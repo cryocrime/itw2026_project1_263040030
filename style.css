@@ -6,8 +6,14 @@
     --tinta: #211a20;
 }
 
-* { margin: 0; padding: 0; box-sizing: border-box; }
-html { scroll-behavior: smooth; }
+* { 
+    margin: 0; 
+    padding: 0;
+     box-sizing: border-box; 
+    }
+html { 
+    scroll-behavior: smooth; 
+}
 
 body {
     font-family: 'Figtree', Arial, sans-serif;
@@ -33,9 +39,16 @@ h1, h2, h3, .logo {
     gap: 48px;
 }
 
-.logo { color: var(--mustard); font-size: 26px; text-decoration: none; }
+.logo { 
+    color: var(--mustard); 
+    font-size: 26px; 
+    text-decoration: none; 
+}
 
-nav { display: flex; flex-direction: column; gap: 6px; }
+nav { display: flex; 
+    flex-direction: column;
+     gap: 6px; 
+    }
 
 nav a {
     color: var(--kertas);
@@ -45,11 +58,22 @@ nav a {
     transition: padding 0.2s, color 0.2s;
 }
 
-nav a:hover { color: var(--mustard); padding-left: 10px; }
+nav a:hover {
+     color: var(--mustard);
+     padding-left: 10px; 
+    }
 
-.konten { margin-left: 220px; }
-section { padding: 80px 8%; }
-h2 { font-size: 40px; margin-bottom: 24px; }
+.konten { 
+    margin-left: 220px;
+ }
+
+section { 
+    padding: 80px 8%; 
+}
+
+h2 { font-size: 40px; 
+    margin-bottom: 24px; 
+}
 
 /* BERANDA */
 .beranda {
@@ -61,9 +85,19 @@ h2 { font-size: 40px; margin-bottom: 24px; }
     gap: 40px;
 }
 
-.beranda h1 { font-size: clamp(40px, 6vw, 80px); color: var(--plum); margin-bottom: 20px; }
-.beranda h3 { font-size: 24px; margin-bottom: 12px; }
-.beranda p { max-width: 440px; margin-bottom: 28px; }
+.beranda h1 { 
+    font-size: clamp(40px, 6vw, 80px); 
+    color: var(--plum); 
+    margin-bottom: 20px; 
+}
+.beranda h3 { 
+    font-size: 24px; 
+    margin-bottom: 12px;
+ }
+.beranda p { 
+    max-width: 440px;
+     margin-bottom: 28px; 
+    }
 
 .beranda img {
     width: 260px;
@@ -85,26 +119,74 @@ h2 { font-size: 40px; margin-bottom: 24px; }
     cursor: pointer;
 }
 
-.tombol:hover { background: transparent; color: var(--plum); }
+.tombol:hover { 
+    background: transparent; 
+    color: var(--plum);
+    transition: 0.2s;
+}
 
 /* TENTANG */
-#tentang p { max-width: 68ch; margin-bottom: 18px; }
+#tentang p { 
+    max-width: 68ch;
+     margin-bottom: 18px;
+     }
 
 /* KEAHLIAN */
-#keahlian { background: var(--hijau); color: white; }
+#keahlian { 
+    background: var(--hijau); 
+    color: white; 
+}
 
-.keahlian { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+.keahlian { 
+    display: grid;
+     grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); 
+     gap: 24px; 
+     .keahlian .skill:nth-child(3) {
+    background: #d9b8e8;
+    color: #211a20;
+}
 
-.skill { padding: 32px; color: var(--tinta); }
-.skill code { display: block; font-size: 32px; margin-bottom: 40px; }
-.skill h3 { font-size: 48px; margin-bottom: 8px; }
-.html { background: var(--mustard); }
-.css { background: var(--kertas); }
+    }
+
+.skill {
+     padding: 32px; 
+    color: var(--tinta); 
+}
+
+.skill code {
+     display: block;
+      font-size: 32px;
+       margin-bottom: 40px; 
+    }
+
+.skill h3 { 
+    font-size: 48px;
+     margin-bottom: 8px; 
+    }
+
+.html { 
+    background: var(--mustard);
+ }
+
+.css { 
+    background: var(--kertas);
+ }
+
+.produser { 
+    background: #d9b8e8; 
+}
 
 /* KONTAK */
-#kontak > p { margin-bottom: 28px; }
+#kontak > p { 
+    margin-bottom: 28px; 
+}
 
-form { display: flex; flex-direction: column; gap: 16px; max-width: 560px; }
+form { 
+    display: flex; 
+    flex-direction: column; 
+    gap: 16px;
+     max-width: 560px; 
+    }
 
 input, textarea {
     padding: 14px 0;
@@ -114,19 +196,36 @@ input, textarea {
     font: 16px 'Figtree', Arial, sans-serif;
 }
 
-form .tombol { align-self: flex-start; }
+form .tombol { 
+    align-self: flex-start; 
+}
 
 a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible {
     outline: 3px solid var(--hijau);
     outline-offset: 3px;
 }
 
-.sidebar a:focus-visible { outline-color: var(--mustard); }
+.sidebar a:focus-visible { 
+    outline-color: var(--mustard); 
+}
 
-.sosial { display: flex; flex-wrap: wrap; gap: 24px; margin-top: 40px; }
-.sosial a { color: var(--plum); font-weight: 600; }
+.sosial { 
+    display: flex; 
+    flex-wrap: wrap; 
+    gap: 24px;
+     margin-top: 40px;
+    }
 
-footer { background: var(--plum); color: var(--kertas); padding: 28px 8%; }
+.sosial a {
+     color: var(--plum); 
+     font-weight: 600; 
+    }
+
+footer { 
+    background: var(--plum); 
+    color: var(--kertas);
+    padding: 28px 8%;
+ }
 
 /* TABLET DAN HP */
 @media (max-width: 800px) {
@@ -139,12 +238,24 @@ footer { background: var(--plum); color: var(--kertas); padding: 28px 8%; }
         z-index: 10;
     }
 
-    nav { flex-direction: row; justify-content: space-between; }
-    nav a { border: none; }
-    nav a:hover { padding-left: 0; }
+    nav {
+         flex-direction: row; 
+         justify-content: space-between; 
+        }
+    nav a {
+         border: none; 
+    }
+    nav a:hover { 
+        padding-left: 0; 
+    }
 
-    .konten { margin-left: 0; }
-    section { padding: 56px 7%; scroll-margin-top: 100px; }
+    .konten { 
+        margin-left: 0; 
+    }
+    section {
+         padding: 56px 7%; 
+        scroll-margin-top: 100px; 
+    }
 
     .beranda {
         flex-direction: column-reverse;
@@ -152,6 +263,11 @@ footer { background: var(--plum); color: var(--kertas); padding: 28px 8%; }
         justify-content: center;
     }
 
-    .beranda img { width: 200px; height: 260px; }
-    .keahlian { grid-template-columns: 1fr; }
-}
+    .beranda img {
+         width: 200px;
+        height: 260px; 
+        }
+    .keahlian { 
+        grid-template-columns: 1fr; 
+    }
+}   
