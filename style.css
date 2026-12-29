@@ -1,203 +1,157 @@
-
-/* Reset CSS */
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    scroll-behavior: smooth;
+:root {
+    --plum: #3b1736;
+    --mustard: #f4b400;
+    --kertas: #f6f7f2;
+    --hijau: #1f6f50;
+    --tinta: #211a20;
 }
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
 
 body {
-    font-family: Arial, sans-serif;
-    background-color: #f8f9fa;
-    color: #333;
-    line-height: 1.6;
+    font-family: 'Figtree', Arial, sans-serif;
+    background: var(--kertas);
+    color: var(--tinta);
+    line-height: 1.7;
 }
 
-/* Header */
-header {
-    background-color: #ffffff;
-    padding: 20px 8%;
-    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+h1, h2, h3, .logo {
+    font-family: 'Bricolage Grotesque', Arial, sans-serif;
+    line-height: 1.1;
 }
 
-nav {
+/* MENU SAMPING */
+.sidebar {
+    position: fixed;
+    inset: 0 auto 0 0;
+    width: 220px;
+    padding: 40px 28px;
+    background: var(--plum);
     display: flex;
+    flex-direction: column;
+    gap: 48px;
+}
+
+.logo { color: var(--mustard); font-size: 26px; text-decoration: none; }
+
+nav { display: flex; flex-direction: column; gap: 6px; }
+
+nav a {
+    color: var(--kertas);
+    text-decoration: none;
+    padding: 8px 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+    transition: padding 0.2s, color 0.2s;
+}
+
+nav a:hover { color: var(--mustard); padding-left: 10px; }
+
+.konten { margin-left: 220px; }
+section { padding: 80px 8%; }
+h2 { font-size: 40px; margin-bottom: 24px; }
+
+/* BERANDA */
+.beranda {
+    min-height: 100vh;
+    background: var(--mustard);
+    display: flex;
+    align-items: center;
     justify-content: space-between;
-    align-items: center;
+    gap: 40px;
 }
 
-.logo {
-    color: #2563eb;
+.beranda h1 { font-size: clamp(40px, 6vw, 80px); color: var(--plum); margin-bottom: 20px; }
+.beranda h3 { font-size: 24px; margin-bottom: 12px; }
+.beranda p { max-width: 440px; margin-bottom: 28px; }
+
+.beranda img {
+    width: 260px;
+    height: 340px;
+    object-fit: cover;
+    flex-shrink: 0;
+    border-radius: 130px 130px 0 0;
+    border: 6px solid var(--plum);
 }
 
-nav ul {
-    display: flex;
-    list-style: none;
-    gap: 25px;
-}
-
-nav ul li a {
-    text-decoration: none;
-    color: #333;
-    font-weight: bold;
-}
-
-nav ul li a:hover {
-    color: #2563eb;
-}
-
-/* Hero */
-.hero {
-    min-height: 85vh;
-    display: flex;
-    align-items: center;
-    padding: 50px 10%;
-}
-
-.hero-content {
-    max-width: 600px;
-}
-
-.greeting {
-    color: #2563eb;
-    font-weight: bold;
-}
-
-.hero h1 {
-    font-size: 45px;
-    margin: 10px 0;
-}
-
-.hero h1 span {
-    color: #2563eb;
-}
-
-.hero h3 {
-    margin-bottom: 15px;
-}
-
-.btn {
+.tombol {
     display: inline-block;
-    margin-top: 25px;
-    padding: 12px 25px;
-    background-color: #2563eb;
+    padding: 14px 28px;
+    background: var(--plum);
     color: white;
+    border: 2px solid var(--plum);
+    font: 600 16px 'Figtree', Arial, sans-serif;
     text-decoration: none;
-    border-radius: 5px;
+    cursor: pointer;
 }
 
-.btn:hover {
-    background-color: #1d4ed8;
+.tombol:hover { background: transparent; color: var(--plum); }
+
+/* TENTANG */
+#tentang p { max-width: 68ch; margin-bottom: 18px; }
+
+/* KEAHLIAN */
+#keahlian { background: var(--hijau); color: white; }
+
+.keahlian { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+
+.skill { padding: 32px; color: var(--tinta); }
+.skill code { display: block; font-size: 32px; margin-bottom: 40px; }
+.skill h3 { font-size: 48px; margin-bottom: 8px; }
+.html { background: var(--mustard); }
+.css { background: var(--kertas); }
+
+/* KONTAK */
+#kontak > p { margin-bottom: 28px; }
+
+form { display: flex; flex-direction: column; gap: 16px; max-width: 560px; }
+
+input, textarea {
+    padding: 14px 0;
+    border: none;
+    border-bottom: 2px solid var(--plum);
+    background: transparent;
+    font: 16px 'Figtree', Arial, sans-serif;
 }
 
-/* Section */
-section {
-    padding: 70px 10%;
+form .tombol { align-self: flex-start; }
+
+a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible {
+    outline: 3px solid var(--hijau);
+    outline-offset: 3px;
 }
 
-section h2 {
-    text-align: center;
-    margin-bottom: 35px;
-    font-size: 28px;
-}
+.sidebar a:focus-visible { outline-color: var(--mustard); }
 
-/* About */
-#about {
-    background-color: white;
-}
+.sosial { display: flex; flex-wrap: wrap; gap: 24px; margin-top: 40px; }
+.sosial a { color: var(--plum); font-weight: 600; }
 
-.about-content {
-    max-width: 700px;
-    margin: auto;
-    text-align: center;
-}
+footer { background: var(--plum); color: var(--kertas); padding: 28px 8%; }
 
-/* Skills */
-.skills-container {
-    display: flex;
-    justify-content: center;
-    gap: 20px;
-    flex-wrap: wrap;
-}
-
-.skill-card {
-    background-color: white;
-    padding: 25px;
-    width: 250px;
-    text-align: center;
-    border-radius: 10px;
-    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
-}
-
-.skill-card h3 {
-    color: #2563eb;
-    margin-bottom: 10px;
-}
-
-/* Projects */
-#projects {
-    background-color: white;
-}
-
-.projects-container {
-    display: flex;
-    justify-content: center;
-    gap: 20px;
-    flex-wrap: wrap;
-}
-
-.project-card {
-    background-color: #f8f9fa;
-    padding: 25px;
-    width: 300px;
-    border-radius: 10px;
-    border-left: 4px solid #2563eb;
-}
-
-.project-card h3 {
-    margin-bottom: 10px;
-}
-
-/* Contact */
-#contact {
-    text-align: center;
-}
-
-.contact-info {
-    margin-top: 20px;
-}
-
-/* Footer */
-footer {
-    background-color: #222;
-    color: white;
-    text-align: center;
-    padding: 20px;
-}
-
-/* Responsive */
-@media (max-width: 768px) {
-    nav {
-        flex-direction: column;
-        gap: 15px;
+/* TABLET DAN HP */
+@media (max-width: 800px) {
+    .sidebar {
+        position: sticky;
+        top: 0;
+        width: 100%;
+        padding: 14px 20px;
+        gap: 8px;
+        z-index: 10;
     }
 
-    nav ul {
-        flex-wrap: wrap;
+    nav { flex-direction: row; justify-content: space-between; }
+    nav a { border: none; }
+    nav a:hover { padding-left: 0; }
+
+    .konten { margin-left: 0; }
+    section { padding: 56px 7%; scroll-margin-top: 100px; }
+
+    .beranda {
+        flex-direction: column-reverse;
+        align-items: flex-start;
         justify-content: center;
-        gap: 15px;
     }
 
-    .hero h1 {
-        font-size: 32px;
-    }
-
-    .hero {
-        min-height: 70vh;
-    }
-
-    section {
-        padding: 50px 7%;
-    }
+    .beranda img { width: 200px; height: 260px; }
+    .keahlian { grid-template-columns: 1fr; }
 }

@@ -1,124 +1,81 @@
-
 <!DOCTYPE html>
 <html lang="id">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portofolio Saya</title>
+    <title>Portfolio Haekal</title>
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <!-- Header -->
-    <header>
+    <header class="sidebar">
+        <a href="#beranda" class="logo">Portofolio</a>
         <nav>
-            <h2 class="logo">MyPortfolio.</h2>
-
-            <ul>
-                <li><a href="#home">Home</a></li>
-                <li><a href="#about">Tentang</a></li>
-                <li><a href="#skills">Keahlian</a></li>
-                <li><a href="#projects">Proyek</a></li>
-                <li><a href="#contact">Kontak</a></li>
-            </ul>
+            <a href="#beranda">Home</a>
+            <a href="#tentang">About</a>
+            <a href="#keahlian">Skills</a>
+            <a href="#kontak">Contact</a>
         </nav>
     </header>
 
-    <!-- Main Content -->
-    <main>
+    <div class="konten">
+        <main>
 
-        <!-- Home -->
-        <section id="home" class="hero">
-            <div class="hero-content">
-                <p class="greeting">Halo, Selamat Datang!</p>
-                <h1>Saya <span>Nama Kamu</span></h1>
-                <h3>Mahasiswa | Web Developer</h3>
-                <p>
-                    Saya adalah seseorang yang tertarik dengan dunia
-                    teknologi dan pengembangan website.
-                </p>
-                <a href="#about" class="btn">Tentang Saya</a>
-            </div>
-        </section>
+            <section id="beranda" class="beranda">
+                <div>
+                    <h1>Muhammad Haekal Z NST</h1>
+                    <h3>Web Developer &amp; Data Analis</h3>
+                    <p>Saya memiliki minat dalam dunia teknologi, khususnya pengembangan website dan pemrograman.</p>
+                    <a href="img/Button/cv.jpg" target="_blank" class="tombol">View CV</a>
+                </div>
+                <img src="assets/profile.jpg" alt="Foto Haekal">
+            </section>
 
-        <!-- About -->
-        <section id="about">
-            <h2>Tentang Saya</h2>
-            <div class="about-content">
-                <p>
-                    Perkenalkan, nama saya Nama Kamu. Saya merupakan
-                    seorang mahasiswa yang memiliki ketertarikan
-                    dalam bidang teknologi informasi, khususnya
-                    pengembangan website.
-                    
-                    Saya senang mempelajari hal baru dan terus
-                    mengembangkan kemampuan dalam bidang teknologi.
-                </p>
-            </div>
-        </section>
+            <section id="tentang">
+                <h2>Tentang Saya</h2>
+                <p>Halo, nama saya Muhammad Haekal Z NST, biasa dipanggil Haekal. Saya tertarik pada dunia teknologi, terutama pengembangan website, pemrograman, dan analisis data. Bagi saya, membuat website adalah cara mengubah ide menjadi sesuatu yang bisa dilihat dan digunakan banyak orang.</p>
+                <p>Saat ini saya terus mengasah kemampuan HTML dan CSS untuk membangun halaman yang rapi, mudah digunakan, dan nyaman dibuka di berbagai ukuran layar. Saya senang mempelajari hal baru dan ingin terus berkembang menjadi Web Developer sekaligus Data Analis yang profesional.</p>
+            </section>
 
-        <!-- Skills -->
-        <section id="skills">
-            <h2>Keahlian Saya</h2>
+            <section id="keahlian">
+                <h2>Keahlian</h2>
+                <div class="keahlian">
+                    <div class="skill html">
+                        <code>&lt;html&gt;</code>
+                        <h3>HTML</h3>
+                        <p>Menyusun struktur dan isi halaman web.</p>
+                    </div>
+                    <div class="skill css">
+                        <code>{ }</code>
+                        <h3>CSS</h3>
+                        <p>Mengatur warna, tata letak, dan tampilan responsif.</p>
+                    </div>
+                </div>
+            </section>
 
-            <div class="skills-container">
-                <article class="skill-card">
-                    <h3>HTML</h3>
-                    <p>Membuat struktur halaman website.</p>
-                </article>
+            <section id="kontak">
+                <h2>Kontak Saya</h2>
+                <p>Silakan hubungi saya melalui formulir atau media sosial berikut.</p>
 
-                <article class="skill-card">
-                    <h3>CSS</h3>
-                    <p>Mendesain tampilan website.</p>
-                </article>
+                <form action="mailto:muhamadirgiarasyid@gmail.com" method="post" enctype="text/plain">
+                    <input type="text" name="Nama" placeholder="Nama Lengkap" aria-label="Nama Lengkap" required>
+                    <input type="email" name="Email" placeholder="Alamat Email" aria-label="Alamat Email" required>
+                    <textarea name="Pesan" rows="5" placeholder="Tulis pesan kamu..." aria-label="Pesan" required></textarea>
+                    <button type="submit" class="tombol">Kirim Pesan</button>
+                </form>
 
-                <article class="skill-card">
-                    <h3>Microsoft Office</h3>
-                    <p>Mengolah dokumen dan data.</p>
-                </article>
-            </div>
-        </section>
+                <div class="sosial">
+                    <a href="mailto:muhamadirgiarasyid@gmail.com">Email</a>
+                    <a href="https://www.instagram.com/mhmdigi_/" target="_blank">Instagram</a>
+                    <a href="https://github.com/muhamadirgiarasyid-ctrl" target="_blank">GitHub</a>
+                </div>
+            </section>
 
-        <!-- Projects -->
-        <section id="projects">
-            <h2>Proyek Saya</h2>
+        </main>
 
-            <div class="projects-container">
-                <article class="project-card">
-                    <h3>Website Portofolio</h3>
-                    <p>
-                        Website pribadi yang dibuat menggunakan
-                        HTML dan CSS.
-                    </p>
-                </article>
-
-                <article class="project-card">
-                    <h3>Website Sederhana</h3>
-                    <p>
-                        Proyek website sederhana sebagai
-                        latihan pengembangan web.
-                    </p>
-                </article>
-            </div>
-        </section>
-
-        <!-- Contact -->
-        <section id="contact">
-            <h2>Hubungi Saya</h2>
-            <p>Jika ingin mengenal saya lebih lanjut, silakan hubungi:</p>
-
-            <div class="contact-info">
-                <p>Email: nama@email.com</p>
-                <p>Instagram: @username</p>
-            </div>
-        </section>
-
-    </main>
-
-    <!-- Footer -->
-    <footer>
-        <p>&copy; 2026 Nama Kamu. All Rights Reserved.</p>
-    </footer>
+        <footer>&copy; 2026 Muhammad Haekal Z NST. All Rights Reserved.</footer>
+    </div>
 
 </body>
 </html>
